@@ -3,7 +3,7 @@
 <h2>Links Úteis</h2>
 <ul>
 <li><a href="https://github.com/munaretto/fsoc/wiki/Requisitos-do-Sistema">Requisitos do Sistema</a></li>
-<li>Modelagem do Sistema</li>
+<li><a href="https://github.com/munaretto/fsoc/wiki/Modelagem-do-Sistema"></a>Modelagem do Sistema</li>
 </ul>
 
 <h2>O trabalho "As Contas Conjuntas" e o <i>fsoc</i></h2>
