@@ -1,4 +1,4 @@
-<h1>Bem-vindo(a) à Wiki do FSOC!</h1>
+<h1>Bem-vindo(a) à Wiki do <i>fsoc</i>!</h1>
 
 <h2>Links Úteis</h2>
 <ul>
