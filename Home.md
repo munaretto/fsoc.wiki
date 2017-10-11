@@ -2,7 +2,6 @@
 
 <h2>Links Úteis</h2>
 <ul>
-<li><a href="https://github.com/munaretto/fsoc/wiki/Requisitos-do-Sistema">Requisitos do Sistema</a></li>
 <li><a href="https://github.com/munaretto/fsoc/wiki/Modelagem-do-Sistema">Modelagem do Sistema</a></li>
 </ul>
 
