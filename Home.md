@@ -11,6 +11,7 @@
 <p>Este propõem o seguinte cenário: cada transação bancária sofre uma taxação de 1% sobre seu valor, exceto para aquelas entre contas conjuntas, que são isentas. Sabendo disso, uma fundação necessita de alguém que, tendo acesso à uma lista de contas conjuntas, possa desenvolver um algorítmo para achar o <strong>caminho mais curto</strong> entre duas pessoas, A e B, que desejam realizar uma transação bancária entre sí.</p>
 
 <h2>Proposta de Solução</h2>
+<h3>A Primeira Abordagem</h3>
 <h2>Desenvolvimento da Solução</h2>
 <h2>Resultados Obtidos</h2>
 <h2>Considerações Finais</h2>
