@@ -3,6 +3,7 @@
 <h2>Links Úteis</h2>
 <ul>
 <li><a href="https://github.com/munaretto/fsoc/wiki/Modelagem-do-Sistema">Modelagem do Sistema</a></li>
+<li><a href="http://nvie.com/posts/a-successful-git-branching-model/">Tutorial sobre GitFlow</a></li>
 </ul>
 
 <h2>O trabalho "As Contas Conjuntas" e o <i>fsoc</i></h2>
