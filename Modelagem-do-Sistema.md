@@ -69,3 +69,4 @@ Apesar de se tratar de um sistema, de início, simples, sendo o seu núcleo cons
 <h2>Diagrama de Contexto de Trabalho</h2>
 <h2>User Story e User Story Mapping</h2>
 <h2>Diagrama de Classes</h2>
+![diagrama classe imgbb.com](https://ibb.co/gPQbvb)
