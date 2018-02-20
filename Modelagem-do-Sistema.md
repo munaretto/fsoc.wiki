@@ -66,7 +66,7 @@ Apesar de se tratar de um sistema, de início, simples, sendo o seu núcleo cons
 ***
 
 <strong>RNF#0006</strong>:Caso não haja ligação entre os dois correntistas, uma mensagem com os dizeres "Não há ligação entre o correntista inicial e o correntista final" deve ser exibida na tela para o usuário
-<h2>Diagrama de Contexto de Trabalho</h2>
+
 <h2>Diagrama de Classes</h2>
 
 
