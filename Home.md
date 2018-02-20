@@ -13,10 +13,7 @@
 
 <h2>Proposta de Solução</h2>
 <p>Para solucionar o problema proposto, elaboramos, após levantamento de requisitos para o sistema, estrutura de classes - que pode ser encontrada <a href="https://github.com/munaretto/fsoc/wiki/Modelagem-do-Sistema">aqui</a> -, com a finalidade de descrever os componentes e a relação entre as unidades do <i>fsoc</i>.</p>
-<p>Como classes, definimos <i>Account</i> como sendo a responsável por conter todas as informações referentes às contas conjuntas, <i>Graph</i> como a estrutura de dados <strong>Grafo</strong> para armazenar as contas, e <i>Core</i>, como uma classe intermediadora entre a estrutura de dados e a interface gráfica.</p>
-<h3>A Primeira Abordagem</h3>
-<h2>Desenvolvimento da Solução</h2>
-<h2>Resultados Obtidos</h2>
-<h2>Considerações Finais</h2>
+<p>Como classes, definimos <i>Account</i> como sendo a responsável por conter todas as informações referentes às contas conjuntas, <i>Graph</i> como a estrutura de dados <strong>Grafo</strong> para armazenar as contas, e <i>Core</i>, como uma classe intermediadora entre a estrutura de dados e a interface gráfica, algo inspirado no que ocorre em projetos que adotam o padrão MVC.</p>
+
 
 
